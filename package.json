@@ -1,0 +1,7 @@
+{
+  "name": "sandbox-analogy",
+  "private": true,
+  "description": "PowerPoint version of the sandbox summary slide (fig10d_slide_pptx.js)",
+  "scripts": { "slide": "node fig10d_slide_pptx.js" },
+  "dependencies": { "pptxgenjs": "^3.12.0" }
+}

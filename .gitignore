@@ -1,0 +1,11 @@
+# intermediate rasters (recreated by the scripts)
+tmp/
+# Node
+node_modules/
+package-lock.json
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+# Office lock files
+~$*
